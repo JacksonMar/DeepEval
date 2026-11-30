@@ -1,0 +1,18 @@
+  [
+    {
+      "name": "capital_france",
+      "input": "What is the capital of France?",
+      "expected_output": "The capital of France is Paris."
+    },
+    {
+      "name": "capital_ukraine",
+      "input": "What is the capital of Ukraine?",
+      "expected_output": "The capital of Ukraine is Kyiv."
+    },
+    {
+      "name": "rag_example",
+      "input": "How many days do I have to return an item?",
+      "expected_output": "You have 30 days to return an item.",
+      "context": ["All customers can return items within 30 days of purchase."]
+    }
+  ]
