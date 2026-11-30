@@ -1,3 +1,4 @@
 deepeval
 ollama
 pytest
+langchain_ollama
