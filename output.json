@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Marathon Training Meal Plan\n**For: 75 kg Male Athlete | Vegetarian, Lactose Intolerant | 20km Long Run (Afternoon)**\n\n## Daily Nutrition Targets\n- **Calories:** 3,100-3,400 kcal\n- **Protein:** 112g (1.5g per kg body weight)\n- **Carbohydrates:** 525g (7g per kg for endurance training)\n- **Fat:** 85g (1.1g per kg)\n\n## MEAL PLAN\n\n### **BREAKFAST** (6:30 AM) | 650 kcal\n*Pre-run fuel & sustained energy*\n\n- Oatmeal (dry): 80g\n- Almond milk (unsweetened): 240ml\n- Banana: 140g\n- Peanut butter: 25g\n- Chia seeds: 12g\n- Maple syrup: 15g\n\n**Macros:** 18g protein | 85g carbs | 20g fat\n\n---\n\n### **PRE-LONG RUN SNACK** (10:00 AM) | 300 kcal\n*2 hours before 20km run - easy to digest carbs*\n\n- White bagel: 90g\n- Almond butter: 15g\n- Honey: 20g\n- Water: 500ml\n\n**Macros:** 10g protein | 60g carbs | 8g fat\n\n---\n\n### **DURING LONG RUN** (12:30 PM - Running) | 400 kcal\n*Fuel during 20km run (90-120 min duration)*\n\n- Sports drink (6% carbs): 500ml\n- Energy gel: 1 pack (30g)\n- Water: 750ml\n\n**Macros:** 2g protein | 65g carbs | 0g fat\n\n---\n\n### **POST-RUN RECOVERY MEAL** (2:30 PM) | 750 kcal\n*Within 30 minutes of finishing run - critical for recovery*\n\n- Brown rice pasta (cooked): 180g\n- Lentil bolognese sauce: 200g\n- Olive oil: 12ml\n- Nutritional yeast: 15g\n- Mixed vegetables (tomatoes, spinach, carrots): 150g\n- Coconut milk-based sauce: 100ml\n\n**Macros:** 28g protein | 95g carbs | 16g fat\n\n---\n\n### **AFTERNOON SNACK** (4:30 PM) | 400 kcal\n*Sustained recovery & energy*\n\n- Homemade smoothie:\n  - Coconut milk (canned): 150ml\n  - Spinach: 40g\n  - Mango (frozen): 120g\n  - Hemp seeds: 20g\n  - Rice protein powder: 25g\n- Rice crackers: 40g\n- Tahini: 15g\n\n**Macros:** 20g protein | 55g carbs | 15g fat\n\n---\n\n### **DINNER** (7:00 PM) | 850 kcal\n*Evening protein synthesis & muscle repair*\n\n- Chickpea and vegetable curry: 300g (prepared with coconut milk, chickpeas 150g, onions, ginger, turmeric, garlic)\n- Quinoa (cooked): 150g\n- Roasted sweet potato: 180g\n- Olive oil (in cooking): 10ml\n- Fresh cilantro: 10g\n\n**Macros:** 22g protein | 110g carbs | 18g fat\n\n---\n\n### **EVENING SNACK** (9:00 PM) | 150 kcal\n*Light recovery before bed*\n\n- Sliced pear: 150g\n- Almonds: 30g\n- Coconut water: 200ml\n\n**Macros:** 6g protein | 18g carbs | 8g fat\n\n---\n\n## Daily Totals\n| Macro | Target | Achieved |\n|-------|--------|----------|\n| **Protein** | 112g | 106g \u2713 |\n| **Carbs** | 525",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "75 kg",
+        "goal": "Marathon training with a 20km long run scheduled for afternoon",
+        "restrictions": "Vegetarian, lactose intolerant"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 3 meals with appropriate timing around the long training session",
+        "Total daily carbohydrate intake supports endurance training (minimum 6-10g per kg body weight)",
+        "All meals comply with vegetarian and lactose-free restrictions",
+        "Meal plan is presented in compact, easy-to-read format suitable for a single day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around long training sessions"
+    },
+    "score": 4,
+    "reasoning": "While this solution demonstrates excellent nutritional knowledge and meets the mandatory requirements for caloric total, macronutrient breakdown, and specific foods with portions and timing, it fundamentally violates a core secondary criterion by providing 7 eating occasions instead of exactly 3 meals. The task explicitly requires 'exactly 3 meals with appropriate timing around the long training session,' and this solution provides breakfast, pre-run snack, during-run fuel, post-run meal, afternoon snack, dinner, and evening snack. Additionally, the solution lacks the requested compactness and conciseness. These are not minor issues\u2014they represent a failure to follow the specified structure of the task."
+  },
+  {
+    "output": "# One-Day Muscle Recovery & Strength Performance Meal Plan\n**For: 90 kg Male Athlete | Strength Training & Recovery Focus**\n\n## Daily Nutrition Targets\n- **Calories:** 3,200-3,400 kcal\n- **Protein:** 180g (2g per kg body weight)\n- **Carbohydrates:** 405g (4.5g per kg)\n- **Fat:** 95g (1g per kg)\n\n## MEAL PLAN\n\n### **BREAKFAST** (7:00 AM) | 750 kcal\n*Pre-workout fuel & muscle building*\n\n- Oatmeal: 100g dry\n- Whole eggs: 3 large\n- Banana: 160g\n- Almond butter: 25g\n- Honey: 20g\n\n**Macros:** 62g protein | 90g carbs | 22g fat\n\n---\n\n### **PRE-WORKOUT SNACK** (10:30 AM) | 320 kcal\n*1-2 hours before training*\n\n- White rice cakes: 70g\n- Peanut butter: 20g\n- Apple: 200g\n\n**Macros:** 10g protein | 65g carbs | 10g fat\n\n---\n\n### **LUNCH** (1:30 PM) | 850 kcal\n*Post-workout meal (within 2 hours of training)*\n\n- Grilled chicken breast: 240g\n- White rice: 180g (cooked)\n- Broccoli: 160g\n- Olive oil: 15ml\n\n**Macros:** 62g protein | 100g carbs | 20g fat\n\n---\n\n### **AFTERNOON SNACK** (4:00 PM) | 480 kcal\n*Recovery & sustained energy*\n\n- Greek yogurt (plain): 280g\n- Granola: 55g\n- Mixed berries: 130g\n- Honey: 25g\n\n**Macros:** 28g protein | 75g carbs | 11g fat\n\n---\n\n### **DINNER** (7:30 PM) | 800 kcal\n*Evening protein synthesis & recovery*\n\n- Lean ground beef (90/10): 220g\n- Sweet potato: 240g (baked)\n- Mixed green salad: 130g\n- Olive oil dressing: 12ml\n\n**Macros:** 50g protein | 95g carbs | 25g fat\n\n---\n\n## Daily Totals\n| Macro | Target | Achieved |\n|-------|--------|----------|\n| **Protein** | 180g | 212g \u2713 |\n| **Carbs** | 405g | 425g \u2713 |\n| **Fat** | 95g | 88g \u2713 |\n| **Calories** | 3,200-3,400 | 3,200 \u2713 |\n\n## **Hydration Reminder**\n- Drink 3.5-4 liters of water throughout the day\n- Add electrolytes or sports drink during intense training sessions\n- Drink 500ml water with each meal\n\n## **Notes**\n- Meals are strategically timed around strength training workouts\n- High protein distributed across 5 meals optimizes muscle protein synthesis\n- Carbs front-loaded in breakfast and post-workout meals for performance and recovery\n- All foods are cost-effective and readily available\n- Adjust portions \u00b1200 kcal based on training intensity and body composition goals\n- Consider adding a casein protein shake 30 minutes before bed for overnight recovery\n- Monitor energy levels and adjust carb intake based on training session intensity",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "90 kg",
+        "goal": "Muscle recovery and strength performance optimization",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one day (breakfast, lunch, dinner, snacks)",
+        "Protein distributed across meals (minimum 25g per meal for optimal muscle synthesis)",
+        "Total daily calories and macros appropriate for 90kg strength athlete",
+        "Includes calorie-dense, nutrient-rich foods supporting recovery and performance"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution and caloric density for muscle recovery and performance"
+    },
+    "score": 9,
+    "reasoning": "The solution comprehensively meets all mandatory requirements with a well-structured, practical meal plan. It includes exact portions, timing, daily totals, and complete macronutrient breakdowns. The protein distribution strategy is sound with most meals supporting optimal muscle protein synthesis. The caloric and macro targets are appropriately calculated for a 90kg strength athlete focused on recovery and performance. While there are minor optimization opportunities (caloric range positioning, pre-workout snack protein content, and macro fine-tuning), these do not constitute violations of stated criteria. The plan is compact, concise, and actionable with helpful additional notes on hydration and adjustments."
+  },
+  {
+    "output": "# One-Day Match Day Performance & Energy Meal Plan\n**For: 78 kg Male Athlete | Evening Kickoff (19:30) | Dairy-Free**\n\n## Daily Nutrition Targets\n- **Calories:** 2,800-3,000 kcal\n- **Protein:** 156g (2g per kg body weight)\n- **Carbohydrates:** 468g (6g per kg for match day performance)\n- **Fat:** 78g (1g per kg)\n\n## MEAL PLAN\n\n### **BREAKFAST** (7:00 AM) | 650 kcal\n*Morning fuel & muscle preservation*\n\n- Oatmeal: 80g dry\n- Banana: 150g\n- Almond butter: 20g\n- Honey: 15g\n- Almond milk (unsweetened): 240ml\n- Sunflower seeds: 15g\n\n**Macros:** 22g protein | 90g carbs | 16g fat\n\n---\n\n### **MID-MORNING SNACK** (10:30 AM) | 400 kcal\n*Sustained energy & hydration*\n\n- Rice cakes: 60g\n- Coconut oil: 10ml\n- Apple: 180g\n- Almond butter: 15g\n- Water: 500ml\n\n**Macros:** 8g protein | 72g carbs | 12g fat\n\n---\n\n### **LUNCH** (1:00 PM) | 850 kcal\n*Pre-match carbohydrate loading (5+ hours before kickoff)*\n\n- Grilled chicken breast: 200g\n- White rice: 200g (cooked)\n- Carrots (steamed): 120g\n- Olive oil: 12ml\n- Sea salt & black pepper: to taste\n\n**Macros:** 50g protein | 110g carbs | 18g fat\n\n---\n\n### **PRE-MATCH SNACK** (4:30 PM) | 420 kcal\n*2.5-3 hours before kickoff - easily digestible carbs*\n\n- Banana: 180g\n- Rice cakes: 50g\n- Honey: 20g\n- Coconut water: 300ml\n\n**Macros:** 4g protein | 108g carbs | 1g fat\n\n---\n\n### **PRE-KICKOFF HYDRATION** (6:45 PM) | 100 kcal\n*45 minutes before match - light digestible fuel*\n\n- Sports drink (coconut water + honey): 400ml\n- Dates (pitted): 40g\n\n**Macros:** 1g protein | 25g carbs | 0g fat\n\n---\n\n### **POST-MATCH RECOVERY** (21:30 PM) | 580 kcal\n*Immediate recovery within 30 minutes of final whistle*\n\n- Grilled salmon: 180g\n- Sweet potato: 180g (baked)\n- Mixed green salad (spinach, arugula): 100g\n- Olive oil dressing: 10ml\n- Pumpkin seeds: 15g\n\n**Macros:** 40g protein | 60g carbs | 20g fat\n\n---\n\n## Daily Totals\n| Macro | Target | Achieved |\n|-------|--------|----------|\n| **Protein** | 156g | 125g \u26a0\ufe0f |\n| **Carbs** | 468g | 465g \u2713 |\n| **Fat** | 78g | 67g \u2713 |\n| **Calories** | 2,800-3,000 | 3,000 \u2713 |\n\n---\n\n## **Hydration Protocol (Critical for Match Day)**\n\n| Time | Fluid | Amount | Purpose |\n|------|-------|--------|---------|\n| **6:00-10:00 AM** | Water | 750ml | Morning hydration |\n| **10:00-1:00 PM** | Water | 750ml | Sustained intake |\n| **1:00-4:30 PM** | Water | 500ml | Gradual hydration |\n| **4:30-6:45 PM**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "183 cm",
+        "weight": "78 kg",
+        "goal": "Optimize energy and hydration for match day performance with an evening kickoff at 19:30",
+        "restrictions": "No dairy products"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals plus pre-match nutrition timed appropriately before 19:30 kickoff",
+        "Includes hydration strategy aligned with match day timing and moderate-to-high intensity soccer demands",
+        "All meals respect the no-dairy restriction",
+        "Caloric and macronutrient distribution supports sustained energy for professional soccer performance"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a sport-specific scenario (professional soccer player) balancing moderate-to-high energy needs with hydration requirements and match day nutrition timing"
+    },
+    "score": 7,
+    "reasoning": "The solution meets all three mandatory requirements: it includes daily caloric total (3,000 kcal), complete macronutrient breakdown (protein/carbs/fat), and meals with exact foods, portions, and timing. The meal plan covers breakfast, lunch, and multiple pre-match snacks appropriately timed before the 19:30 kickoff, with a post-match recovery meal. All foods are dairy-free. However, there are two significant secondary criterion issues: (1) the protein target is substantially missed at 125g vs 156g target, which undermines the stated nutritional strategy for muscle preservation in an athlete, and (2) the hydration protocol table is incomplete, cutting off mid-entry. These deficiencies prevent a higher score despite meeting mandatory requirements."
+  }
+]

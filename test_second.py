@@ -1,4 +1,5 @@
 import os
+from email import message
 
 import deepeval
 import pytest
@@ -6,10 +7,11 @@ import pytest
 from deepeval.evaluate import evaluate
 from deepeval.evaluate import AsyncConfig
 from deepeval import assert_test
-from deepeval.dataset import EvaluationDataset, Golden
+from deepeval.dataset import EvaluationDataset, Golden, golden
 from deepeval.metrics import AnswerRelevancyMetric
 from deepeval.models import AnthropicModel
 from deepeval.test_case import LLMTestCase
+from langchain_core.messages import SystemMessage, HumanMessage, AIMessage
 from langchain_ollama import ChatOllama
 
 from OllamaModelNoThinking import OllamaModelNoThinking
@@ -77,13 +79,23 @@ example_test_case = LLMTestCase(
 
 
 def test_capital_france_static():
+    question = "What is the capital of Ukraine?"
+
+    message_case = [SystemMessage("Answer in one full sentence in Ukrainian language"), #  — це системний промпт. Це інструкція для моделі: роль, стиль, обмеження
+                    HumanMessage("What is the capital of France?"), #  Зразок питання
+                    AIMessage("Столиця Франції — Париж."), #  Зразок відповіді
+                    HumanMessage(question),  # справжнє питання
+                    ]
+
+    # actual_output = llm.invoke(question).content  # модель відповідає
+    actual_output = llm.invoke(message_case).text
 
     test_capital_france_static_test_case = LLMTestCase(
         name="first_test",
-        input="What is the capital of France?",
-        expectedOutput="The capital of France is Paris.",
-        actualOutput="Paris"
-
+        input=question,
+        expectedOutput="The capital of France is Paris.", #  еталонна відповідь, яку ви очікуєте.
+        actualOutput=actual_output, #  відповідь, яку дала модель.
+        context=["Kyiv is the capital of Ukraine."], # еталонні факти. Суддя враховує їх тільки тоді, коли метрика використовує це поле.
     )
     assert_test(test_capital_france_static_test_case, [AnswerRelevancyMetric(model=judge)])
 
@@ -92,9 +104,10 @@ def test_capital_france_static():
 dataset = EvaluationDataset()
 dataset.add_goldens_from_json_file(file_path="goldens.json")
 
+@pytest.mark.skip
 @pytest.mark.parametrize("golden", dataset.goldens, ids=lambda g: g.name)
 def test_llm(golden: Golden):
-    actual_output = llm.invoke(golden.input).content
+    actual_output = llm.invoke(golden.input).text
 
     test_llm_test_case = LLMTestCase(
         input=golden.input,

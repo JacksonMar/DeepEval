@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "75 kg",
+      "goal": "Marathon training with a 20km long run scheduled for afternoon",
+      "restrictions": "Vegetarian, lactose intolerant"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals with appropriate timing around the long training session",
+      "Total daily carbohydrate intake supports endurance training (minimum 6-10g per kg body weight)",
+      "All meals comply with vegetarian and lactose-free restrictions",
+      "Meal plan is presented in compact, easy-to-read format suitable for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around long training sessions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "90 kg",
+      "goal": "Muscle recovery and strength performance optimization",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one day (breakfast, lunch, dinner, snacks)",
+      "Protein distributed across meals (minimum 25g per meal for optimal muscle synthesis)",
+      "Total daily calories and macros appropriate for 90kg strength athlete",
+      "Includes calorie-dense, nutrient-rich foods supporting recovery and performance"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing high protein distribution and caloric density for muscle recovery and performance"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183 cm",
+      "weight": "78 kg",
+      "goal": "Optimize energy and hydration for match day performance with an evening kickoff at 19:30",
+      "restrictions": "No dairy products"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus pre-match nutrition timed appropriately before 19:30 kickoff",
+      "Includes hydration strategy aligned with match day timing and moderate-to-high intensity soccer demands",
+      "All meals respect the no-dairy restriction",
+      "Caloric and macronutrient distribution supports sustained energy for professional soccer performance"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific scenario (professional soccer player) balancing moderate-to-high energy needs with hydration requirements and match day nutrition timing"
+  }
+]
